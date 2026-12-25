@@ -1,0 +1,34 @@
+# USB-C connector
+C165948
+# microSD socket
+C91145
+# Battery charger BQ25883RGER
+C544362
+# 5V buck-boost TPS630701 (fixed 5V)
+C2876599
+# 3.3V buck LMR51430XDDCR (500 kHz)
+C5185863
+# IMU ICM-45686
+C22459454
+# Barometer BMP580
+C22391138
+# Buttons
+C720477
+# 25 MHz crystal
+C9006
+# 32.768 kHz crystal
+C32346
+# Ferrite bead
+C141723
+# 3.3V inductor
+C18236327
+# 5V inductor
+C3033018
+# Charger inductor
+C435392
+
+C544362
+
+C2765186
+
+C109322
