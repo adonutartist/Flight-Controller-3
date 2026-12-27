@@ -7544,10 +7544,22 @@
 		(uuid "3cbfe9b5-aec4-4b09-af5a-8189de4aca1c")
 	)
 	(junction
+		(at 252.73 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e43d130-5bb9-461c-afbd-8a6dde6780cc")
+	)
+	(junction
 		(at 433.07 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40ef458c-0416-4b79-a760-ed9c48914bf5")
+	)
+	(junction
+		(at 245.11 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "447619bc-86fc-40cc-8f24-80c248bf05e7")
 	)
 	(junction
 		(at 373.38 30.48)
@@ -7694,6 +7706,12 @@
 		(uuid "70825e4c-d738-4e0d-a117-0492faedb6c4")
 	)
 	(junction
+		(at 260.35 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70a8bd27-9290-47d2-9454-e7677671e0c9")
+	)
+	(junction
 		(at 125.73 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7746,6 +7764,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "89b66301-f9da-4afc-8fb0-155a3fe3a9c4")
+	)
+	(junction
+		(at 267.97 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c5b27ee-8057-4840-9af2-24b1267cd3ee")
 	)
 	(junction
 		(at 50.8 172.72)
@@ -7854,6 +7878,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6403a6b-252b-4855-9c2f-c767d7e6460d")
+	)
+	(junction
+		(at 237.49 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfeddbf9-b43d-4189-84c0-1d7864d3d2f6")
 	)
 	(junction
 		(at 300.99 105.41)
@@ -8162,6 +8192,16 @@
 			(type default)
 		)
 		(uuid "03f7df24-ffce-4667-a04d-9b14bee0b362")
+	)
+	(wire
+		(pts
+			(xy 260.35 64.77) (xy 267.97 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04ea8a20-5364-42ff-9544-75f41c884ac2")
 	)
 	(wire
 		(pts
@@ -9052,6 +9092,16 @@
 			(type default)
 		)
 		(uuid "505e9f47-34a4-4737-80ce-20ac7d947e83")
+	)
+	(wire
+		(pts
+			(xy 245.11 64.77) (xy 252.73 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50cf0bea-1189-4691-b9dd-6f831288d927")
 	)
 	(wire
 		(pts
@@ -10265,6 +10315,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 64.77) (xy 245.11 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9944fae-d2a5-478e-828b-918b14e51373")
+	)
+	(wire
+		(pts
 			(xy 162.56 104.14) (xy 162.56 105.41)
 		)
 		(stroke
@@ -10622,6 +10682,16 @@
 			(type default)
 		)
 		(uuid "ce6d2753-a204-406d-a41e-e0df0cf16b7b")
+	)
+	(wire
+		(pts
+			(xy 252.73 64.77) (xy 260.35 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf561fa9-3a32-41ca-8011-a74c889f2b7c")
 	)
 	(wire
 		(pts
@@ -11245,6 +11315,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 64.77) (xy 275.59 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb80ff31-b064-41e1-9b70-a02e5209a7d9")
+	)
+	(wire
+		(pts
 			(xy 33.02 25.4) (xy 44.45 25.4)
 		)
 		(stroke
@@ -11612,16 +11692,6 @@
 			(justify left bottom)
 		)
 		(uuid "78a53261-f2e7-4a85-973d-33db8a589c40")
-	)
-	(label "ICM_INT2"
-		(at 520.7 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7a6ff680-ed61-488f-a7f8-c42cb60e1cbb")
 	)
 	(label "BMP_INT"
 		(at 204.47 149.86 180)
@@ -22508,6 +22578,84 @@
 			(project "flightcontroller"
 				(path "/b5746ee2-0a7d-4797-a4ee-42b178274e2e"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 237.49 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5b7c937-2e84-449a-9792-8e31e3cab451")
+		(property "Reference" "#PWR051"
+			(at 237.49 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 237.49 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 237.49 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0476b1e0-edcf-416c-993f-b7e616d0aeda")
+		)
+		(instances
+			(project "flightcontroller"
+				(path "/b5746ee2-0a7d-4797-a4ee-42b178274e2e"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
